@@ -72,8 +72,3 @@ For an independent check of the first row, the Hagen–Poiseuille equation gives
 ## Scope and limitations
 
 The model assumes steady, fully developed flow of incompressible water through a full, straight, horizontal pipe of constant diameter. It excludes entrance effects, bends, valves, elevation changes and pump efficiency. The calculated power represents frictional dissipation in the pipe. Selecting a pump or an economical pipe size requires additional system and cost data.
-
-## References
-
-- [US EPA, EPANET 2.2 User Manual](https://19january2021snapshot.epa.gov/sites/static/files/2020-05/documents/epanet_userss_manual_2.2.0.pdf#page=32), sections 3.1 and 12.1. Pipe head loss and friction factor methods. This workbook leaves transitional losses undefined.
-- [Cairo University, MEP 588, Physical Properties of Water](https://acc-vlab.cu.edu.eg/files/diploma/teaching/7__MEP-588_Teaching_Materials_Videos_and_References_for_Fluid_dynamics/MEP588-Part3-Reference.pdf#page=12), page 12. Density and viscosity at 20 °C.
